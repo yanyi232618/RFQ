@@ -1,0 +1,38 @@
+2026-04-23 18:50:03 [INFO] core.market_data: Binance ticker: [Market] BNBUSDT bid=631.9000 ask=631.9100 mid=631.9050 spread=0.0100
+2026-04-23 18:50:03 [INFO] core.binance_client: BinanceClient initialized: base_url=https://api.binance.com testnet=False
+2026-04-23 18:50:03 [DEBUG] core.binance_client: API request: GET https://api.binance.com/api/v3/time
+2026-04-23 18:50:03 [DEBUG] core.binance_client: API response: {"serverTime": 1776941405546}
+2026-04-23 18:50:03 [DEBUG] core.binance_client: API request: GET https://api.binance.com/api/v3/exchangeInfo?symbol=BNBUSDT
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API response: {"timezone": "UTC", "serverTime": 1776941405662, "rateLimits": [{"rateLimitType": "REQUEST_WEIGHT", "interval": "MINUTE", "intervalNum": 1, "limit": 6000}, {"rateLimitType": "ORDERS", "interval": "SECOND", "intervalNum": 10, "limit": 100}, {"rateLimitType": "ORDERS", "interval": "DAY", "intervalNum": 1, "limit": 200000}, {"rateLimitType": "RAW_REQUESTS", "interval": "MINUTE", "intervalNum": 5, "limit": 300000}], "exchangeFilters": [], "symbols": [{"symbol": "BNBUSDT", "status": "TRADING", "baseA
+2026-04-23 18:50:04 [INFO] core.binance_client: Loaded symbol filters: [Filters BNBUSDT] step_size=0.00100000 tick_size=0.01000000 min_notional=5.00000000 min_qty=0.00100000
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API request: GET https://api.binance.com/api/v3/account?timestamp=1776941404107&signature=<REDACTED>
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API response: {"makerCommission": 10, "takerCommission": 10, "buyerCommission": 0, "sellerCommission": 0, "commissionRates": {"maker": "0.00100000", "taker": "0.00100000", "buyer": "0.00000000", "seller": "0.00000000"}, "canTrade": true, "canWithdraw": true, "canDeposit": true, "brokered": false, "requireSelfTradePrevention": false, "preventSor": false, "updateTime": 1776941336629, "accountType": "SPOT", "balances": [{"asset":"BNB","free":"<REDACTED>","locked":"0.00000000"},{"asset":"USDT","free":"<REDACTED>","locked":"0.00000000"}
+2026-04-23 18:50:04 [INFO] Stage2: Synced initial balances from account: <REDACTED> BNB + <REDACTED> USDT
+2026-04-23 18:50:04 [INFO] core.binance_client: BinanceClient initialized: base_url=https://api.binance.com testnet=False
+2026-04-23 18:50:04 [INFO] core.market_data: Binance ticker: [Market] BNBUSDT bid=631.9000 ask=631.9100 mid=631.9050 spread=0.0100
+2026-04-23 18:50:04 [INFO] core.pricing: Generated quote: [Quote 184742fd] BNBUSDT bid=630.9571 ask=632.8529 mid=631.9050 spread=30.0bps qty=0.1627
+2026-04-23 18:50:04 [DEBUG] core.pricing:   mid=631.9050 half_spread=0.9479 exposure=0.0000 skew=0.0000
+2026-04-23 18:50:04 [INFO] core.rfq: RFQ trade executed: [Trade f543a9d9] taker_BUY price=632.8529 qty=0.1627 notional=102.97
+2026-04-23 18:50:04 [INFO] core.rfq:   Taker BUY 0.1627 BNBUSDT @ 632.8529 ¡ú MM SELL
+2026-04-23 18:50:04 [INFO] core.pnl: Spread income: 0.1542 USDT (0.9479/unit ¡Á 0.1627)
+2026-04-23 18:50:04 [INFO] core.position: Position after RFQ: [Position] base=0.0292 quote=1545.03 net_exposure=-0.1627 trades=1 hedges=0
+2026-04-23 18:50:04 [INFO] core.market_data: Binance ticker: [Market] BNBUSDT bid=631.9000 ask=631.9100 mid=631.9050 spread=0.0100
+2026-04-23 18:50:04 [INFO] core.hedge: Hedge order created: BUY 0.1627 @ target 631.9100 (for RFQ trade f543a9d9)
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API request: GET https://api.binance.com/api/v3/exchangeInfo?symbol=BNBUSDT
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API response: {"timezone": "UTC", "serverTime": 1776941406277, "rateLimits": [{"rateLimitType": "REQUEST_WEIGHT", "interval": "MINUTE", "intervalNum": 1, "limit": 6000}, {"rateLimitType": "ORDERS", "interval": "SECOND", "intervalNum": 10, "limit": 100}, {"rateLimitType": "ORDERS", "interval": "DAY", "intervalNum": 1, "limit": 200000}, {"rateLimitType": "RAW_REQUESTS", "interval": "MINUTE", "intervalNum": 5, "limit": 300000}], "exchangeFilters": [], "symbols": [{"symbol": "BNBUSDT", "status": "TRADING", "baseA
+2026-04-23 18:50:04 [INFO] core.binance_client: Loaded symbol filters: [Filters BNBUSDT] step_size=0.00100000 tick_size=0.01000000 min_notional=5.00000000 min_qty=0.00100000
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API request: GET https://api.binance.com/api/v3/ticker/bookTicker?symbol=BNBUSDT
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API response: {"symbol": "BNBUSDT", "bidPrice": "631.90000000", "bidQty": "10.42400000", "askPrice": "631.91000000", "askQty": "46.57300000"}
+2026-04-23 18:50:04 [INFO] core.binance_client: Placing MARKET order: BUY 0.16200000 BNBUSDT (raw_qty=0.1627)
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API request: POST https://api.binance.com/api/v3/order
+2026-04-23 18:50:04 [DEBUG] core.binance_client: API response: {"symbol": "BNBUSDT", "orderId": 11661833174, "orderListId": -1, "clientOrderId": "<REDACTED>", "transactTime": 1776941406477, "price": "0.00000000", "origQty": "0.16200000", "executedQty": "0.16200000", "origQuoteOrderQty": "0.00000000", "cummulativeQuoteQty": "102.36942000", "status": "FILLED", "timeInForce": "GTC", "type": "MARKET", "side": "BUY", "workingTime": 1776941406477, "fills": [{"price": "631.91000000", "qty": "0.16200000", "commission": "0.00012150", "commissionAsset": "
+2026-04-23 18:50:04 [INFO] core.binance_client: Order response: orderId=11661833174 status=FILLED executedQty=0.16200000 fills=1
+2026-04-23 18:50:04 [INFO] core.live_hedge: [OK] LIVE hedge filled: BUY 0.162 @ 631.9100 (target 631.9100, slippage 0.0000)
+2026-04-23 18:50:04 [INFO] core.live_hedge:    Commission: {'BNB': 0.0001215}
+2026-04-23 18:50:04 [INFO] core.pnl: Hedge cost: 0.0008 USDT (0.0050/unit ¡Á 0.1620)
+2026-04-23 18:50:04 [WARNING] core.pnl: Partial hedge: 0.162000/0.162700 hedged, residual=0.000700 remains as open exposure
+2026-04-23 18:50:04 [INFO] core.pnl: Round-trip PnL: 0.1527 USDT (RFQ @ 632.8529 x 0.162000 -> Hedge @ 631.9100)
+2026-04-23 18:50:04 [INFO] core.position: Position after hedge: [Position] base=0.1912 quote=1442.66 net_exposure=-0.0007 trades=1 hedges=1
+2026-04-23 18:50:04 [INFO] core.pnl: PnL snapshot: [PnL] realized=0.1527 unrealized=0.0007 total=0.1534 spread_income=0.1542 hedge_cost=0.0008 portfolio=1563.46
+2026-04-23 18:50:05 [INFO] core.market_data: Binance ticker: [Market] BNBUSDT bid=631.9000 ask=631.9100 mid=631.9050 spread=0.0100
+2026-04-23 18:50:05 [INFO] core.pnl: PnL snapshot: [PnL] realized=0.1527 unrealized=0.0007 total=0.1534 spread_income=0.1542 hedge_cost=0.0008 portfolio=1563.46

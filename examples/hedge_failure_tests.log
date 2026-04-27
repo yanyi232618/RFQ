@@ -1,0 +1,13 @@
+2026-04-23 18:31:20,144 [INFO] core.binance_client: BinanceClient initialized: base_url=https://testnet.binance.vision testnet=True
+2026-04-23 18:31:20,144 [DEBUG] core.binance_client: API request: GET https://testnet.binance.vision/api/v3/time
+2026-04-23 18:31:20,261 [DEBUG] core.binance_client: API response: {"serverTime": 1776940281819}
+2026-04-23 18:31:20,261 [DEBUG] core.binance_client: API request: GET https://testnet.binance.vision/api/v3/exchangeInfo?symbol=BNBUSDT
+2026-04-23 18:31:20,374 [DEBUG] core.binance_client: API response: {"timezone": "UTC", "serverTime": 1776940281928, "rateLimits": [{"rateLimitType": "REQUEST_WEIGHT", "interval": "MINUTE", "intervalNum": 1, "limit": 6000}, {"rateLimitType": "ORDERS", "interval": "SECOND", "intervalNum": 10, "limit": 50}, {"rateLimitType": "ORDERS", "interval": "DAY", "intervalNum": 1, "limit": 160000}, {"rateLimitType": "RAW_REQUESTS", "interval": "MINUTE", "intervalNum": 5, "limit": 300000}], "exchangeFilters": [], "symbols": [{"symbol": "BNBUSDT", "status": "TRADING", "baseAs
+2026-04-23 18:31:20,374 [INFO] core.binance_client: Loaded symbol filters: [Filters BNBUSDT] step_size=0.00100000 tick_size=0.01000000 min_notional=5.00000000 min_qty=0.00100000
+2026-04-23 18:31:20,374 [DEBUG] core.binance_client: API request: GET https://testnet.binance.vision/api/v3/ticker/bookTicker?symbol=BNBUSDT
+2026-04-23 18:31:20,491 [DEBUG] core.binance_client: API response: {"symbol": "BNBUSDT", "bidPrice": "631.43000000", "bidQty": "42.45900000", "askPrice": "631.44000000", "askQty": "78.69500000"}
+2026-04-23 18:31:20,491 [WARNING] core.binance_client: Notional 0.6314300000 below min 5.00000000 for BNBUSDT
+2026-04-23 18:31:20,491 [WARNING] core.binance_client: Quantity 0E-8 below min_qty 0.00100000 for BNBUSDT
+2026-04-23 18:31:20,491 [INFO] core.binance_client: BinanceClient initialized: base_url=https://testnet.binance.vision testnet=True
+2026-04-23 18:31:20,491 [DEBUG] core.binance_client: API request: GET https://testnet.binance.vision/api/v3/account?timestamp=1776940280491&signature=<REDACTED>
+2026-04-23 18:31:20,617 [ERROR] core.binance_client: Binance API error: code=-1022 msg=Signature for this request is not valid.

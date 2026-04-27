@@ -1,0 +1,78 @@
+2026-04-23 14:28:26 [INFO] core.market_data: Using MOCK market data
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #1: [Market] BNBUSDT bid=599.6771 ask=599.9770 mid=599.8270 spread=0.2999
+2026-04-23 14:28:26 [INFO] core.pricing: Generated quote: [Quote 25bce39e] BNBUSDT bid=598.9273 ask=600.7268 mid=599.8270 spread=30.0bps qty=0.5653
+2026-04-23 14:28:26 [DEBUG] core.pricing:   mid=599.8270 half_spread=0.8997 exposure=0.0000 skew=0.0000
+2026-04-23 14:28:26 [INFO] core.rfq: RFQ trade executed: [Trade 8934a7ed] taker_SELL price=598.9273 qty=0.5653 notional=338.57
+2026-04-23 14:28:26 [INFO] core.rfq:   Taker SELL 0.5653 BNBUSDT @ 598.9273 ¡ú MM BUY
+2026-04-23 14:28:26 [INFO] core.pnl: Spread income: 0.5086 USDT (0.8998/unit ¡Á 0.5653)
+2026-04-23 14:28:26 [INFO] core.position: Position after RFQ: [Position] base=5.5653 quote=4661.43 net_exposure=0.5653 trades=1 hedges=0
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #2: [Market] BNBUSDT bid=599.4698 ask=599.7696 mid=599.6197 spread=0.2998
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge order created: SELL 0.5653 @ target 599.4698 (for RFQ trade 8934a7ed)
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge filled: [Hedge 8805a000] SELL qty=0.5653/0.5653 price=599.4447 status=FILLED slippage=0.0251
+2026-04-23 14:28:26 [INFO] core.hedge:   Slippage: 0.0251 (0.42 bps)
+2026-04-23 14:28:26 [INFO] core.pnl: Hedge cost: 0.2161 USDT (0.3823/unit ¡Á 0.5653)
+2026-04-23 14:28:26 [INFO] core.pnl: Round-trip PnL: 0.2925 USDT (RFQ @ 598.9273 x 0.565300 -> Hedge @ 599.4447)
+2026-04-23 14:28:26 [INFO] core.position: Position after hedge: [Position] base=5.0000 quote=5000.29 net_exposure=0.0000 trades=1 hedges=1
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=0.2925 unrealized=0.0000 total=0.2925 spread_income=0.5086 hedge_cost=0.2161 portfolio=7998.39
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #3: [Market] BNBUSDT bid=601.0450 ask=601.3456 mid=601.1953 spread=0.3006
+2026-04-23 14:28:26 [INFO] core.pricing: Generated quote: [Quote dc2985ea] BNBUSDT bid=600.2935 ask=602.0971 mid=601.1953 spread=30.0bps qty=1.2219
+2026-04-23 14:28:26 [DEBUG] core.pricing:   mid=601.1953 half_spread=0.9018 exposure=0.0000 skew=0.0000
+2026-04-23 14:28:26 [INFO] core.rfq: RFQ trade executed: [Trade 10b9938e] taker_BUY price=602.0971 qty=1.2219 notional=735.70
+2026-04-23 14:28:26 [INFO] core.rfq:   Taker BUY 1.2219 BNBUSDT @ 602.0971 ¡ú MM SELL
+2026-04-23 14:28:26 [INFO] core.pnl: Spread income: 1.1019 USDT (0.9018/unit ¡Á 1.2219)
+2026-04-23 14:28:26 [INFO] core.position: Position after RFQ: [Position] base=3.7781 quote=5735.99 net_exposure=-1.2219 trades=2 hedges=1
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #4: [Market] BNBUSDT bid=602.2308 ask=602.5320 mid=602.3814 spread=0.3012
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge order created: BUY 1.2219 @ target 602.5320 (for RFQ trade 10b9938e)
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge filled: [Hedge 4e3ae6a1] BUY qty=1.2219/1.2219 price=602.5377 status=FILLED slippage=0.0057
+2026-04-23 14:28:26 [INFO] core.hedge:   Slippage: 0.0057 (0.09 bps)
+2026-04-23 14:28:26 [INFO] core.pnl: Hedge cost: 1.6403 USDT (1.3424/unit ¡Á 1.2219)
+2026-04-23 14:28:26 [INFO] core.pnl: Round-trip PnL: -0.5384 USDT (RFQ @ 602.0971 x 1.221900 -> Hedge @ 602.5377)
+2026-04-23 14:28:26 [INFO] core.position: Position after hedge: [Position] base=5.0000 quote=4999.75 net_exposure=0.0000 trades=2 hedges=2
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=-0.2459 unrealized=-0.0000 total=-0.2459 spread_income=1.6105 hedge_cost=1.8564 portfolio=8011.66
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #5: [Market] BNBUSDT bid=602.9598 ask=603.2614 mid=603.1106 spread=0.3016
+2026-04-23 14:28:26 [INFO] core.pricing: Generated quote: [Quote c39413b0] BNBUSDT bid=602.2059 ask=604.0153 mid=603.1106 spread=30.0bps qty=1.1664
+2026-04-23 14:28:26 [DEBUG] core.pricing:   mid=603.1106 half_spread=0.9047 exposure=0.0000 skew=0.0000
+2026-04-23 14:28:26 [INFO] core.rfq: RFQ trade executed: [Trade cf1a2a25] taker_BUY price=604.0153 qty=1.1664 notional=704.52
+2026-04-23 14:28:26 [INFO] core.rfq:   Taker BUY 1.1664 BNBUSDT @ 604.0153 ¡ú MM SELL
+2026-04-23 14:28:26 [INFO] core.pnl: Spread income: 1.0552 USDT (0.9047/unit ¡Á 1.1664)
+2026-04-23 14:28:26 [INFO] core.position: Position after RFQ: [Position] base=3.8336 quote=5704.28 net_exposure=-1.1664 trades=3 hedges=2
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #6: [Market] BNBUSDT bid=603.4471 ask=603.7489 mid=603.5980 spread=0.3018
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge order created: BUY 1.1664 @ target 603.7489 (for RFQ trade cf1a2a25)
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge filled: [Hedge c50221ff] BUY qty=1.1664/1.1664 price=603.8786 status=FILLED slippage=0.1297
+2026-04-23 14:28:26 [INFO] core.hedge:   Slippage: 0.1297 (2.15 bps)
+2026-04-23 14:28:26 [INFO] core.pnl: Hedge cost: 0.8958 USDT (0.7680/unit ¡Á 1.1664)
+2026-04-23 14:28:26 [INFO] core.pnl: Round-trip PnL: 0.1594 USDT (RFQ @ 604.0153 x 1.166400 -> Hedge @ 603.8786)
+2026-04-23 14:28:26 [INFO] core.position: Position after hedge: [Position] base=5.0000 quote=4999.91 net_exposure=0.0000 trades=3 hedges=3
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=-0.0864 unrealized=-0.0001 total=-0.0865 spread_income=2.6658 hedge_cost=2.7522 portfolio=8017.90
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #7: [Market] BNBUSDT bid=603.0681 ask=603.3697 mid=603.2189 spread=0.3016
+2026-04-23 14:28:26 [INFO] core.pricing: Generated quote: [Quote d5570b42] BNBUSDT bid=602.3141 ask=604.1237 mid=603.2189 spread=30.0bps qty=1.2196
+2026-04-23 14:28:26 [DEBUG] core.pricing:   mid=603.2189 half_spread=0.9048 exposure=0.0000 skew=0.0000
+2026-04-23 14:28:26 [INFO] core.rfq: RFQ trade executed: [Trade 10fe0876] taker_SELL price=602.3141 qty=1.2196 notional=734.58
+2026-04-23 14:28:26 [INFO] core.rfq:   Taker SELL 1.2196 BNBUSDT @ 602.3141 ¡ú MM BUY
+2026-04-23 14:28:26 [INFO] core.pnl: Spread income: 1.1035 USDT (0.9048/unit ¡Á 1.2196)
+2026-04-23 14:28:26 [INFO] core.position: Position after RFQ: [Position] base=6.2196 quote=4265.33 net_exposure=1.2196 trades=4 hedges=3
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #8: [Market] BNBUSDT bid=601.8685 ask=602.1695 mid=602.0190 spread=0.3010
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge order created: SELL 1.2196 @ target 601.8685 (for RFQ trade 10fe0876)
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge filled: [Hedge edb326ef] SELL qty=1.2196/1.2196 price=601.7223 status=FILLED slippage=0.1462
+2026-04-23 14:28:26 [INFO] core.hedge:   Slippage: 0.1462 (2.43 bps)
+2026-04-23 14:28:26 [INFO] core.pnl: Hedge cost: 1.8253 USDT (1.4966/unit ¡Á 1.2196)
+2026-04-23 14:28:26 [INFO] core.pnl: Round-trip PnL: -0.7218 USDT (RFQ @ 602.3141 x 1.219600 -> Hedge @ 601.7223)
+2026-04-23 14:28:26 [INFO] core.position: Position after hedge: [Position] base=5.0000 quote=4999.19 net_exposure=0.0000 trades=4 hedges=4
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=-0.8082 unrealized=-0.0001 total=-0.8083 spread_income=3.7693 hedge_cost=4.5775 portfolio=8009.29
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #9: [Market] BNBUSDT bid=604.0461 ask=604.3482 mid=604.1971 spread=0.3021
+2026-04-23 14:28:26 [INFO] core.pricing: Generated quote: [Quote 57232951] BNBUSDT bid=603.2909 ask=605.1034 mid=604.1971 spread=30.0bps qty=0.7465
+2026-04-23 14:28:26 [DEBUG] core.pricing:   mid=604.1971 half_spread=0.9063 exposure=0.0000 skew=0.0000
+2026-04-23 14:28:26 [INFO] core.rfq: RFQ trade executed: [Trade 58129003] taker_SELL price=603.2909 qty=0.7465 notional=450.36
+2026-04-23 14:28:26 [INFO] core.rfq:   Taker SELL 0.7465 BNBUSDT @ 603.2909 ¡ú MM BUY
+2026-04-23 14:28:26 [INFO] core.pnl: Spread income: 0.6765 USDT (0.9062/unit ¡Á 0.7465)
+2026-04-23 14:28:26 [INFO] core.position: Position after RFQ: [Position] base=5.7465 quote=4548.83 net_exposure=0.7465 trades=5 hedges=4
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #10: [Market] BNBUSDT bid=604.1354 ask=604.4375 mid=604.2865 spread=0.3021
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge order created: SELL 0.7465 @ target 604.1354 (for RFQ trade 58129003)
+2026-04-23 14:28:26 [INFO] core.hedge: Hedge filled: [Hedge 38fda3a7] SELL qty=0.7465/0.7465 price=604.1072 status=FILLED slippage=0.0282
+2026-04-23 14:28:26 [INFO] core.hedge:   Slippage: 0.0282 (0.47 bps)
+2026-04-23 14:28:26 [INFO] core.pnl: Hedge cost: 0.0671 USDT (0.0899/unit ¡Á 0.7465)
+2026-04-23 14:28:26 [INFO] core.pnl: Round-trip PnL: 0.6094 USDT (RFQ @ 603.2909 x 0.746500 -> Hedge @ 604.1072)
+2026-04-23 14:28:26 [INFO] core.position: Position after hedge: [Position] base=5.0000 quote=4999.80 net_exposure=0.0000 trades=5 hedges=5
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=-0.1988 unrealized=-0.0002 total=-0.1990 spread_income=4.4458 hedge_cost=4.6446 portfolio=8021.23
+2026-04-23 14:28:26 [DEBUG] core.market_data: Mock tick #11: [Market] BNBUSDT bid=605.1907 ask=605.4934 mid=605.3420 spread=0.3027
+2026-04-23 14:28:26 [INFO] core.pnl: PnL snapshot: [PnL] realized=-0.1988 unrealized=-0.0002 total=-0.1990 spread_income=4.4458 hedge_cost=4.6446 portfolio=8026.51
